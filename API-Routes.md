@@ -25,20 +25,20 @@ This route renders the landing page of the app. Unless a user is logged in, this
 
 # Reviews
 
-* GET /reviews/:userId/reviews
+* GET /reviews/
 
 ****Lyft & Uber have a unique review system. You can only see a drivers rating, you can't see that drivers specific reviews,
 You can however see any reviews you have left for drivers. So it would get any reviews you have left for drivers.****
 
-* POST /reviews/:userId/reviews/:reviewId
+* POST /reviews/
 
 ****Posts a review. Eventually it should post a review to your review collection, as well as a user_id for the driver and the drivers reviews,
 IE: user.id 2 is_driver picks up user.id 3 is_driver=false. user.id 3 posts a rating/review of user.id 2 which saves the drivers rating That review gets saved to reviews/3/reviews. I should have probably left users and drivers a separate table. But for simplicity, review should only attach to the passenger user_id****
 
-* PUT /reviews/:userId/reviews/:reviewId
+* PUT /reviews/:reviewId
 
 ****Updates a review on a specific driver****
 
-* DELETE /reviews/:userId/reviews/:reviewId
+* DELETE /reviews/:reviewId
 
 ****Delete's a review on a specific driver****
