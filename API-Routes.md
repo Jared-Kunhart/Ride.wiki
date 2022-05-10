@@ -8,10 +8,10 @@ This route renders the landing page of the app. Unless a user is logged in, this
 
 ## Users
 
-    - GET /signup
-    - POST /signup
-    - GET /login
-    - POST /login
+    GET /signup
+    POST /signup
+    GET /login
+    POST /login
 
 ## Trips
     
