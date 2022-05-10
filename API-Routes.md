@@ -7,8 +7,7 @@ This route renders the landing page of the app. Unless a user is logged in, this
     - GET /
 
 ## Users
-* Users can sign up, log in, or log in as demo user.
-    
+
     - GET /signup
     - POST /signup
     - GET /login
