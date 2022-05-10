@@ -10,14 +10,14 @@ Ride, a Lyft clone, is a website for users to
 * Logged in users are directed to Ride Request Page.
 * Logged out users are directed to a Splash Page.
 
-## 2. Destination (CRUD)
+## 2. Trips (CRUD)
 
 * Logged in users can request a ride.
 * Logged in users can see their ride.
 * Logged in users can update their destination.
 * Logged in users can cancel(delete) their ride before a certain amount of time.
 
-## 3. Reviews(CRUD)
+## 3. Reviews (CRUD)
 
 * Logged in users can create a review.
 * Logged in users can read their review.
