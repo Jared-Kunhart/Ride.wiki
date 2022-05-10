@@ -32,8 +32,8 @@ You can however see any reviews you have left for drivers. So it would get any r
 
 * POST /reviews/
 
-****Posts a review. Eventually it should post a review to your review collection, as well as a user_id for the driver and the drivers reviews,
-IE: user.id 2 is_driver picks up user.id 3 is_driver=false. user.id 3 posts a rating/review of user.id 2 which saves the drivers rating That review gets saved to reviews/3/reviews. I should have probably left users and drivers a separate table. But for simplicity, review should only attach to the passenger user_id****
+Posts a review. Eventually it should post a review to your review collection, as well as a user_id for the driver and the drivers reviews,
+IE: user.id 2 is_driver picks up user.id 3 is_driver=false. user.id 3 posts a rating/review of user.id 2 which saves the drivers rating. That review gets saved. I should have probably left users and drivers a separate table. But for simplicity, review should only attach to the passenger user_id for now.
 
 * PUT /reviews/:reviewId
 
