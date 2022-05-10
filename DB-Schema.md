@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/89172742/167684395-0e991015-a87b-4c6d-a861-46ab1ab84b12.png)
 
+[Database Schema](https://dbdiagram.io/d/627998a17f945876b6e5f7e9)
+
 # **Database Schema**
 
 ## `User`
