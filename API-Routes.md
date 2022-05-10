@@ -6,21 +6,21 @@ This route renders the landing page of the app. Unless a user is logged in, this
 
     - GET /
 
-## Users
+# Users
 
-    GET /signup
-    POST /signup
-    GET /login
-    POST /login
+    - GET /signup
+    - POST /signup
+    - GET /login
+    - POST /login
 
-## Trips
+# Trips
     
     - POST /trip/:tripId
     - GET /trip/:tripId
     - PUT /trip/:tripId
     - DELETE /trip/:tripId
 
-## Reviews
+# Reviews
 
     - GET /reviews/:userId   
         _Lyft & Uber have a unique review system. You can only see a drivers rating, you can't see that drivers specific reviews,
