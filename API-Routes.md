@@ -23,14 +23,18 @@ This route renders the landing page of the app. Unless a user is logged in, this
 # Reviews
 
 * GET /reviews/:userId   
-        _Lyft & Uber have a unique review system. You can only see a drivers rating, you can't see that drivers specific reviews,
-         You can however see any reviews you have left for drivers. So it would get any reviews you have left for drivers._
+
+_Lyft & Uber have a unique review system. You can only see a drivers rating, you can't see that drivers specific reviews,
+You can however see any reviews you have left for drivers. So it would get any reviews you have left for drivers._
 
 * POST /reviews/:userId
-        _Posts a review to a driver that has is_driver=True and that drivers user_id_    
+
+_Posts a review to a driver that has is_driver=True and that drivers user_id_    
 
 * PUT /reviews/:userId/:reviewId
-        _Updates a review on a specific driver_
+
+_Updates a review on a specific driver_
 
 * DELETE /reviews/:userId/:reviewId
-        _Delete's a review on a specific driver_
+
+_Delete's a review on a specific driver_
