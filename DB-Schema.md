@@ -25,6 +25,9 @@
 | origin_id      | integer   | not null              |
 | destination_id | integer   | not null              |
 
+* `user_id` references `User` table
+* `origin_id` references `Marker` table
+* `destination_id` references `Marker` table
 
 
 ## `Review`
