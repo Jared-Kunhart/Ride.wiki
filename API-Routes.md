@@ -16,6 +16,8 @@ This route renders the landing page of the app. Unless a user is logged in, this
 # Trips
     
 * POST /trip/:tripId
+**** No get unless a trip is actually created
+
 * GET /trip/:tripId
 * PUT /trip/:tripId
 * DELETE /trip/:tripId
