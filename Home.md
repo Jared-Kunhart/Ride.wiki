@@ -53,7 +53,7 @@ Welcome to the Ride wiki!
 
 ## Review
 
-* I can create a review after the ride is over.
+* I can create a review after the ride is over and leave the content blank if I'm in a rush and just do a rating.
   * I can read my review after the ride is over.
     * I can update my review after the ride is over.
       * I can delete a review after the ride is over.
